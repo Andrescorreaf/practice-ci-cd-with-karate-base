@@ -82,11 +82,9 @@ Karate permite escribir pruebas de API en formato Gherkin. Este proyecto incluye
 - Gradle
 - GitHub Actions
 
-## Autores
+## Autor
 
 - Andres F. Correa
-- Mauro L. Ibarra P.
-- Johan E. Agudelo
 
 ## Relacionados
 
